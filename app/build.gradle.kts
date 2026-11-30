@@ -27,4 +27,5 @@ android {
 
 dependencies {
     implementation("dev.ffmpegkit-maintained:ffmpeg-kit-full:8.1.7")
+    implementation("androidx.appcompat:appcompat:1.7.0")
 }
